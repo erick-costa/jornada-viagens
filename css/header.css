@@ -14,6 +14,10 @@ header {
   height: 64px;
 }
 
+.logo-desktop {
+  display: none;
+}
+
 input[type="checkbox"]:checked ~ nav {
   display: block;
   position: absolute;
@@ -55,5 +59,34 @@ nav {
     display: flex;
     padding: 0;
     gap: 40px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  header {
+    padding: 0 120px;
+  }
+
+  .logo {
+    width: 260px;
+    height: 64px;
+  }
+
+  .img-mobile {
+    display: none;
+  }
+
+  .img-desktop {
+    display: block;
+  }
+
+  .list-links a:hover {
+    color: var(--primary-color);
+  }
+}
+
+@media screen and (min-width: 1800px) {
+  header {
+    padding: 0 160px;
   }
 }
